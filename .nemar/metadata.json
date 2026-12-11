@@ -1,0 +1,85 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Hirsch, Joy": {
+      "orcid": "0000-0002-1418-6489",
+      "affiliations": [
+        {
+          "name": "Yale University",
+          "identifier": "https://ror.org/03v76x132",
+          "scheme": "ROR"
+        }
+      ]
+    }
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.5061/dryad.p5hqbzkt4",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1101/2023.01.30.23284243",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001506",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001506",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "funding_references": [
+    {
+      "funder_name": "National Institute of Mental Health",
+      "award_number": "R01 MH111629"
+    }
+  ],
+  "title": "Neural and visual processing of social gaze cueing in typical and ASD adults",
+  "license": "CC0-1.0",
+  "dataset_type": "derivative",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "nirs"
+  ],
+  "resource_type_specific": "fNIRS Dataset",
+  "sizes": [
+    "1.17 GB (204 files)"
+  ],
+  "formats": [
+    ".json",
+    ".snirf",
+    ".tsv"
+  ],
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 51 adults, including autistic (ASD) and typically developing participants, performing social gaze cueing tasks with a human and a robot agent. Data were acquired with a Shimadzu LABNIRS system and are released as oxygenated and deoxygenated haemoglobin concentration changes, converted to BIDS-NIRS (SNIRF) from the public Dryad release. The dataset supports study of neural and visual processing of social gaze cueing in autism.",
+  "methods_description": "Whole-head fNIRS was recorded with a Shimadzu LABNIRS system using three wavelengths (780, 805, 830 nm) at roughly 8.5 Hz or 8.1 Hz. The released HbO, HbR and HbT concentration tables were converted unchanged to SNIRF 1.1, with event markers written as stim groups. Participants performed human and robot gaze cueing tasks.",
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "social gaze cueing"
+    },
+    {
+      "term": "Autism Spectrum Disorder",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D000067877"
+    },
+    {
+      "term": "hemoglobin"
+    },
+    {
+      "term": "eye tracking"
+    },
+    {
+      "term": "BIDS-NIRS"
+    }
+  ],
+  "source_hash": "3f92150e46e57e22fa37a1e984ce282513b1316b491dd4b90439eb88b2cae72d"
+}
