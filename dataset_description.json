@@ -19,20 +19,20 @@
     {
       "Name": "fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)",
       "Version": "39913c5c0e",
-      "CodeURL": "https://github.com/nemarDatasets/nm000918/tree/main/code",
+      "CodeURL": "https://github.com/nemarDatasets/nm001506/tree/main/code",
       "Description": "Conversion of the public release to BIDS-NIRS"
     }
   ],
   "SourceDatasets": [
     {
-      "URL": "https://datadryad.org/dataset/doi:10.5061/dryad.p5hqbzkt4",
       "DOI": "10.5061/dryad.p5hqbzkt4",
-      "Version": "1"
+      "Version": "1",
+      "URL": "https://doi.org/10.5061/dryad.p5hqbzkt4"
     }
   ],
   "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.1101/2023.01.30.23284243).",
   "EthicsApprovals": [
-    "All participants provided written and verbal informed consent under guidelines and regulations approved by the Yale University Human Investigation Committee (HIC # 1512016895) approved by the Yale University Human Investigation Committee (HIC # 1512016895)"
+    "All participants provided written and verbal informed consent under guidelines and regulations approved by the Yale University Human Investigation Committee (HIC # 1512016895)"
   ],
   "Funding": [
     "National Institute of Mental Health, R01 MH111629"
