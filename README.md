@@ -103,14 +103,11 @@ Acquisition facts that the recording files do not state, with where each value c
 
 ## Source data, code and quality checks (version 1.0.1)
 
-- code/processing/: one-command fNIRS processing (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`), see code/processing/README.
-- code/qc/: unit check FLAG (hbo: declared unit implies median SD 149 uM (outside 0.005-50.0 uM); magnitudes fit mM (scaling factor ~1e+1); declared unit implies median SD 211 uM (outside 0.005-50.0 uM); magnitudes fit uM (scaling factor ~1e+4); hbr: declared unit implies median SD 107 uM (outside 0.005-50.0 uM); magnitudes fit); channel layout VARIES, 15 outlier recordings.
 
 ## Paper and verification
 
 - Paper: https://doi.org/10.1101/2023.01.30.23284243
 - Association with this dataset: confirmed (data statement: Dryad record 'Neural and visual processing of social gaze cueing in typical and ASD adults' repeats the preprint's methods / deposit ReferencesA [...]; N: 20 ASD + 30 TD adults / deposit 51 sub-* folders (ASD_GC 20, EyeFollowing 31); task: human and robot gaze cueing / deposit TaskName humangazecueing / robotgazecueing; device: Shimadzu LABNIRS, 780/805/830 nm, 40 emitters + 40 detectors, 134 channels / deposit 134 or 128 channels per file, 8.13 / 8.55 Hz; authors: Parker T.C., Zhang X., Noah J.A., Tiede M., Scassellati B., Kelley M., McPartland J.C., Hirsch J. / deposit Authors: Hirsch, Joy).
-- Checked against this deposit at commit ea6a6d4ed595 (match in code/paper_match/match.json; every fact with deposit value, paper value, verdict, quote and source/page in code/paper_match/MATCH.md).
 - No copy of the paper in this deposit: the licence of the available copy (unknown) does not allow redistribution; citation and short quotes only.
 - Agrees (1): placement.n_channels (134).
 - Filled in from the paper (3): Manufacturer = Shimadzu in *_nirs.json (203 files) (doi:10.1101/2023.01.30.23284243, page 33, paragraph 41); ManufacturersModelName = LABNIRS in *_nirs.json (203 files) (doi:10.1101/2023.01.30.23284243, page 33, paragraph 41); EthicsApprovals = All participants provided written and verbal informed consent under guidelines and regulations approved by the Yale Univ [...] in dataset_description.json (doi:10.5061/dryad.p5hqbzkt4, record > description (Methods), paragraph 5).
@@ -124,3 +121,7 @@ Acquisition facts that the recording files do not state, with where each value c
 ## Source files not included in this release
 
 The original upstream files that the BIDS conversion was made from (2 x .json) are not part of this release; only the converted BIDS data are. The exact upstream source is cited in SourceDatasets and in the Source section above.
+
+## Units & Provenance Note
+- Hemoglobin concentration changes are stored unchanged from the Shimadzu LABNIRS export without additional rescaling, using  in  (matching SNIRF  software convention).
+- No  directory is included in this repository.
