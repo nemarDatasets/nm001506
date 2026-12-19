@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Neural and visual processing of social gaze cueing in typical and ASD adults",
-  "description": "This dataset contains whole-head functional near-infrared spectroscopy (fNIRS) recordings from typically developing and autistic (ASD) adults performing social gaze cueing tasks with a human and a robot partner. It holds oxygenated and deoxygenated haemoglobin concentration changes from 51 participants (203 recordings) acquired on a Shimadzu LABNIRS system, converted to BIDS-NIRS (SNIRF) from a public Dryad release. The data support investigation of neural and visual processing of social gaze cueing in autism.",
-  "methods_description": "Hemodynamic signals were acquired with a whole-head Shimadzu LABNIRS fNIRS system using three wavelengths (780, 805, 830 nm) at about 8.5 Hz or 8.1 Hz sampling. Participants performed human and robot gaze cueing tasks. Exported HbO, HbR and HbT tables were converted unchanged to SNIRF.",
+  "description": "A BIDS-NIRS derivative conversion of a public Dryad release of whole-head fNIRS recordings from 51 adults, including autistic (ASD) and typically developing participants, performing social gaze cueing tasks with human and robot gaze cues. The release contains 203 SNIRF recordings of oxygenated and deoxygenated haemoglobin concentration changes acquired with a Shimadzu LABNIRS system, converted without altering the values.",
+  "methods_description": "Hemodynamic signals were recorded with a whole-head Shimadzu LABNIRS fNIRS system using three wavelengths (780, 805, 830 nm). Participants performed human and robot gaze cueing tasks. The exported HbO, HbR and HbT tables were converted unchanged to SNIRF/BIDS-NIRS, with event codes written as stimulus groups.",
   "license": "CC0-1.0",
   "dataset_type": "derivative",
   "authors": {
@@ -31,13 +31,13 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D000067877"
     },
     {
-      "term": "hemoglobin"
+      "term": "gaze"
     },
     {
-      "term": "eye tracking"
+      "term": "hemoglobin concentration"
     },
     {
-      "term": "BIDS-NIRS"
+      "term": "SNIRF"
     }
   ],
   "related_identifiers": [
@@ -81,7 +81,8 @@
     ".json",
     ".md",
     ".snirf",
-    ".tsv"
+    ".tsv",
+    ".yml"
   ],
-  "source_hash": "a84f0ac33fa396439cb48651dc24e16b2aa98c884aadcb4dd27cafddb7967c73"
+  "source_hash": "90e9fdc8ed775281e50c3da26318432b6b3a99c20812714f5bf7e609c099ee0a"
 }
