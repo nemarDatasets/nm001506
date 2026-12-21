@@ -3,7 +3,7 @@
 ## What this dataset is
 
 BIDS (derivative) fNIRS dataset: Neural and visual processing of social gaze cueing in typical and ASD adults. This deposit contains 51 participant(s); 203 SNIRF recording(s); task(s): humangazecueing, robotgazecueing. Source record: https://datadryad.org/dataset/doi:10.5061/dryad.p5hqbzkt4.
-NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). Please cite the original release.
+BIDS-NIRS conversion of the public Dryad release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). Please cite the original release.
 
 Associated preprint: Parker et al. (2023). Neural and visual processing of social gaze cueing in typical and ASD adults. https://doi.org/10.1101/2023.01.30.23284243
 ## Dataset type: derivative
@@ -22,7 +22,7 @@ Hirsch, Joy. "Neural and visual processing of social gaze cueing in typical and 
 - Creators (repository metadata): Hirsch, Joy
 - Publication year: 2023
 - Licence stated by the source: CC0-1.0
-- Associated paper: doi:10.1101/2023.01.30.23284243 (Neural and visual processing of social gaze cueing in typical and ASD adults) [repository metadata (unknown)]
+- Associated paper: doi:10.1101/2023.01.30.23284243 (Neural and visual processing of social gaze cueing in typical and ASD adults)
 
 
 ## Licence and ethics status (2026-12-01)
@@ -105,13 +105,12 @@ Acquisition facts that the recording files do not state, with where each value c
 ## Paper and verification
 
 - Paper: https://doi.org/10.1101/2023.01.30.23284243
-- Association with this dataset: confirmed (data statement: Dryad record 'Neural and visual processing of social gaze cueing in typical and ASD adults' repeats the preprint's methods / deposit ReferencesA [...]; N: 20 ASD + 30 TD adults / deposit 51 sub-* folders (ASD_GC 20, EyeFollowing 31); task: human and robot gaze cueing / deposit TaskName humangazecueing / robotgazecueing; device: Shimadzu LABNIRS, 780/805/830 nm, 40 emitters + 40 detectors, 134 channels / deposit 134 or 128 channels per file, 8.13 / 8.55 Hz; authors: Parker T.C., Zhang X., Noah J.A., Tiede M., Scassellati B., Kelley M., McPartland J.C., Hirsch J. / deposit Authors: Hirsch, Joy).
+- Association with this dataset: confirmed (data statement: Dryad record 'Neural and visual processing of social gaze cueing in typical and ASD adults' repeats the preprint's methods / deposit ReferencesA; N: 20 ASD + 30 TD adults / deposit 51 sub-* folders (ASD_GC 20, EyeFollowing 31); task: human and robot gaze cueing / deposit TaskName humangazecueing / robotgazecueing; device: Shimadzu LABNIRS, 780/805/830 nm, 40 emitters + 40 detectors, 134 channels / deposit 134 or 128 channels per file, 8.13 / 8.55 Hz; authors: Parker T.C., Zhang X., Noah J.A., Tiede M., Scassellati B., Kelley M., McPartland J.C., Hirsch J. / deposit Authors: Hirsch, Joy).
 - No copy of the paper in this deposit: the licence of the available copy (unknown) does not allow redistribution; citation and short quotes only.
 - Agrees (1): placement.n_channels (134).
-- Filled in from the paper (3): Manufacturer = Shimadzu in *_nirs.json (203 files) (doi:10.1101/2023.01.30.23284243, page 33, paragraph 41); ManufacturersModelName = LABNIRS in *_nirs.json (203 files) (doi:10.1101/2023.01.30.23284243, page 33, paragraph 41); EthicsApprovals = All participants provided written and verbal informed consent under guidelines and regulations approved by the Yale Univ [...] in dataset_description.json (doi:10.5061/dryad.p5hqbzkt4, record > description (Methods), paragraph 5).
+- Filled in from the paper (3): Manufacturer = Shimadzu in *_nirs.json (203 files) (doi:10.1101/2023.01.30.23284243, page 33, paragraph 41); ManufacturersModelName = LABNIRS in *_nirs.json (203 files) (doi:10.1101/2023.01.30.23284243, page 33, paragraph 41); EthicsApprovals = All participants provided written and verbal informed consent under guidelines and regulations approved by the Yale Univ in dataset_description.json (doi:10.5061/dryad.p5hqbzkt4, record > description (Methods), paragraph 5).
 - Stated by the paper, not in the BIDS metadata of this deposit (documented in the preprint, not written into data or participant files) (10): device.wavelengths_nm (780, 805, 830); placement.holder (optode holder cap); placement.regions (whole head (full cortical coverage)); placement.digitized (yes); placement.digitizer (Structure.IO 3D scanner); participants.age_mean (asd: 27; td: 23); participants.age_sd (asd: 5.9; td: 4.4); participants.age_range (18, 40); participants.age_unit (years); participants.population (patients: autism spectrum disorder (adults), adults (typically developed)).
 - Disagrees (4): device.sampling_rate_hz: deposit 8.13008, 8.54701, paper 37; placement.n_sources: deposit 134, 128, paper 40; placement.n_detectors: deposit 134, 128, paper 40; participants.n: deposit 51, paper 50. The data were kept; see Known issues.
-- Ethics (paper): "All participants provided written and verbal informed consent under guidelines and regulations approved by the Yale University Human Investigation Committee (HIC # 1512016895)" "approved by the Yale University Human Investigation Committee (HIC # 1512016895)" (doi:10.5061/dryad.p5hqbzkt4, record > description (Methods), paragraph 5); consent: "All participants provided written and verbal informed consent under guidelines and regulations approved by the Yale University Human Investigation Committee || Assessment of the ASD participants’ capa [...]".
 ## SNIRF container notes
 - Optode positions are stored as NaN in the SNIRF probe: the conversion kept only positions stored inside the original recording files, and these carried none (earlier versions of these files held zeros, which are not positions). Positions kept elsewhere in the original release (for example probe or layout files) may still be recovered.
 - All 203 files open with `mne.io.read_raw_snirf` (MNE-Python 1.13.2) and pass the pysnirf2 validator; the data arrays are identical to the previous version.

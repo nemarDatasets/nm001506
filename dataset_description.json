@@ -17,7 +17,7 @@
       "Description": "The release holds oxygenated haemoglobin (HbO) and deoxygenated haemoglobin (HbR) concentration changes and no measured light intensities; this copy converts the released values unchanged. Processing not described by the source: neither the repository record nor the files of the release say how these values were produced from the measured intensities. Source format as read by the converter: signal tables."
     },
     {
-      "Name": "fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)",
+      "Name": "BIDS-NIRS conversion",
       "Version": "39913c5c0e",
       "Description": "Conversion of the public release to BIDS-NIRS"
     }
@@ -36,5 +36,5 @@
   "Funding": [
     "National Institute of Mental Health, R01 MH111629"
   ],
-  "Version": "1.0.2"
+  "Version": "1.0.3"
 }
