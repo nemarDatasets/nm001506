@@ -1,9 +1,9 @@
 {
   "version": "2.0",
-  "pipeline_stage": "enriched",
+  "pipeline_stage": "validated",
   "title": "Neural and visual processing of social gaze cueing in typical and ASD adults",
-  "description": "A functional near-infrared spectroscopy (fNIRS) dataset of 51 adults, autistic (ASD) and typically developing, performing gaze-cueing tasks with a human partner and with a robot. It contains oxygenated and deoxygenated hemoglobin concentration changes from 203 recordings acquired with a Shimadzu LABNIRS system. The data are converted to BIDS-NIRS (SNIRF) from the public Dryad release.",
-  "methods_description": "Hemodynamic signals were acquired with a whole-head Shimadzu LABNIRS fNIRS system using three wavelengths (780, 805, 830 nm) at about 8.5 Hz or 8.1 Hz. Participants completed human and robot gaze-cueing tasks. Released HbO/HbR/HbT tables were converted unchanged to SNIRF.",
+  "description": "A BIDS-NIRS derivative conversion of a Dryad release of whole-head fNIRS recordings from 51 adults, autistic (ASD) and typically developing, performing gaze-cueing tasks with human and robot agents. The data hold oxygenated and deoxygenated haemoglobin concentration changes (203 SNIRF recordings, about 10.7 hours) acquired with a Shimadzu LABNIRS system. The dataset supports study of neural and visual processing of social gaze cueing in autism spectrum disorder.",
+  "methods_description": "Hemodynamic signals were acquired with a whole-head Shimadzu LABNIRS fNIRS system using three wavelengths (780, 805, 830 nm) at about 8.1-8.5 Hz. Released HbO, HbR and HbT signal tables were converted unchanged to SNIRF 1.1 and organised in BIDS-NIRS, with event markers converted to stimulus groups.",
   "license": "CC0-1.0",
   "dataset_type": "derivative",
   "authors": {
@@ -23,18 +23,18 @@
       "term": "fNIRS"
     },
     {
-      "term": "gaze cueing"
-    },
-    {
       "term": "Autism Spectrum Disorder",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D000067877"
     },
     {
+      "term": "gaze cueing"
+    },
+    {
       "term": "social cognition"
     },
     {
-      "term": "hemoglobin"
+      "term": "hemoglobin concentration"
     },
     {
       "term": "human-robot interaction"
@@ -84,5 +84,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "33bde95054df5af1bc6bf769d848454f2533a6e2df7325f96a994bebf958ffe3"
+  "source_hash": "87425a136f461a754613cf80bae00e8b7292fd64253543136c93f5fa99a9bf4a"
 }
