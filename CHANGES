@@ -1,5 +1,6 @@
 1.0.3	2026-12-21
   - Removed internal converter name from GeneratedBy[1].Name and removed literal truncation markers, repository-metadata placeholder, and prompt extraction fragments from README.md.
+  - 2026-12-21: Completed the truncated README source cells (Device, Wavelengths) and the ReferencesAndLinks note; paired 384 channels.tsv rows (128 channels) with 8.54701 Hz and 402 rows (134 channels) with 8.13008 Hz; listed both sampling rates in At a glance; fixed a garbled conversion phrase and a duplicated HIC clause.
 
 1.0.2	2026-12-21
   - Removed GeneratedBy CodeURL, fixed medRxiv DOI typo (10.1101/2023.01.30.23284243), removed empty Source data/code heading, MATCH.md, R6/ paths, and blank-gap unit sentences from README.md, corrected omitted-files statement, added File organization section, and added official CC0-1.0 LICENSE.
