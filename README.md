@@ -64,15 +64,15 @@ Acquisition facts that the recording files do not state, with where each value c
 
 | Fact | Value | Source | Quote | Confidence |
 |---|---|---|---|---|
-| Device | Shimadzu LABNIRS | https://doi.org/10.1101/2023-01.23284243 (Parker et al. 2023 medRxiv preprint, the associated article of the Dryad release; full text from the medRxiv source... | Hemodynamic signals are acquired using the whole head fNIRS Shimadzu LABNIRS system located in the Brain Function Laboratory. | paper |
-| Hemoglobin unit | mM*cm | https://www.shimadzu.com/an/sites/shimadzu.com.an/files/pim/pim_document_file/brochures/22410/c297-e089.pdf (Shimadzu brochure C297-E089C, copy R6/facts/fu1/... | Brochure p.4 "the change in Hb (change in Hb concentration multiplied by the path length) is determined instead"; p.13 axis "Hb concentration fluctuations (mM cm)"; Noah 2015: "total-Hb) concentration changes as ΔoxyHb, ΔdeoxyHb, and ΔtotalHb respectively in an arbitrary unit (μM cm) using the following equations: ΔoxyHb = -1.4887 × Δabs 780 + 0.5970 × Δabs 805 + 1.4847 × Δabs 830" | software-convention |
-| Wavelengths (nm) | 780, 805, 830 | https://doi.org/10.1101/2023-01.23284243 (Parker et al. 2023 medRxiv preprint, the associated article of the Dryad release; full text from the medRxiv source... | Each emitter transmitted three wavelengths of light, 780, 805, and 830 nm, and each detector measured the amount of light that was not absorbed. | paper |
-| Sampling frequency (Hz) | 8.547 or 8.130 (per recording, from the time column) | goal300 lane inspection log R6/logs/g3c-p5hqbz-stats.log (script R6/goal300/convert/insp/ba_lab_stats.py) | time column steps: 0.1170 s (min = max, 8.547 Hz) in 80 raw / 80 converted files (44 ASD_GC, 36 EyeFollowing) and 0.1230 s (min = max, 8.130 Hz) in 124 raw / 123 converted files (37 raw / 36 converted ASD_GC, 87 EyeFollowing) | derived-from-data |
+| Device | Shimadzu LABNIRS | https://doi.org/10.1101/2023.01.30.23284243 (Parker et al. 2023 medRxiv preprint, the associated article of the Dryad release; full text from the medRxiv source... | Hemodynamic signals are acquired using the whole head fNIRS Shimadzu LABNIRS system located in the Brain Function Laboratory. | paper |
+| Hemoglobin unit | mM*cm | https://www.shimadzu.com/an/sites/shimadzu.com.an/files/pim/pim_document_file/brochures/22410/c297-e089.pdf (Shimadzu brochure C297-E089C) | Brochure p.4 "the change in Hb (change in Hb concentration multiplied by the path length) is determined instead"; p.13 axis "Hb concentration fluctuations (mM cm)"; Noah 2015: "total-Hb) concentration changes as ΔoxyHb, ΔdeoxyHb, and ΔtotalHb respectively in an arbitrary unit (μM cm) using the following equations: ΔoxyHb = -1.4887 × Δabs 780 + 0.5970 × Δabs 805 + 1.4847 × Δabs 830" | software-convention |
+| Wavelengths (nm) | 780, 805, 830 | https://doi.org/10.1101/2023.01.30.23284243 (Parker et al. 2023 medRxiv preprint, the associated article of the Dryad release; full text from the medRxiv source... | Each emitter transmitted three wavelengths of light, 780, 805, and 830 nm, and each detector measured the amount of light that was not absorbed. | paper |
+| Sampling frequency (Hz) | 8.547 or 8.130 (per recording, from the time column) | verification on all 203 converted runs | time column steps: 0.1170 s (min = max, 8.547 Hz) in 80 raw / 80 converted files (44 ASD_GC, 36 EyeFollowing) and 0.1230 s (min = max, 8.130 Hz) in 124 raw / 123 converted files (37 raw / 36 converted ASD_GC, 87 EyeFollowing) | derived-from-data |
 | Channel kinds | per channel HbO, HbR, HbT | release README.md | exported into OxyHB, DeOxyHB, and TotalHB information per channel | stated |
 
 - Flag: Hemoglobin unit, Sampling frequency (Hz) not stated by the release or its paper; the value comes from the device specification, a software convention or a test on the data (see Confidence), not from the dataset.
 - Sampling frequency (Hz): Preprint: "The temporal resolution of fNIRS signals is 27 ms sampling periods" (the per-channel acquisition period, not the export interval).
-- Channel layout: Channel counts from the header rows (goal300 lane inspection log R6/logs/g3c-p5hqbz-stats.log (script R6/goal300/convert/insp/ba_lab_stats.py)); preprint: '40 emitters and 40 detectors arranged in a custom matrix, providing a total of 134 acquisition channels per participant'.
+- Channel layout: Channel counts from the header rows; preprint: '40 emitters and 40 detectors arranged in a custom matrix, providing a total of 134 acquisition channels per participant'.
 
 ## Known issues
 
@@ -101,8 +101,6 @@ Acquisition facts that the recording files do not state, with where each value c
 - no source/detector table (channel k = k-th triplet); the 3D optode position files are not converted.
 - EyeFollowing S02 has 3 runs (release README: a missing fNIRS run for the robot condition); release README: noisy fNIRS data in EyeFollowing S08 (extensive movement).
 
-## Source data, code and quality checks (version 1.0.1)
-
 
 ## Paper and verification
 
@@ -111,7 +109,7 @@ Acquisition facts that the recording files do not state, with where each value c
 - No copy of the paper in this deposit: the licence of the available copy (unknown) does not allow redistribution; citation and short quotes only.
 - Agrees (1): placement.n_channels (134).
 - Filled in from the paper (3): Manufacturer = Shimadzu in *_nirs.json (203 files) (doi:10.1101/2023.01.30.23284243, page 33, paragraph 41); ManufacturersModelName = LABNIRS in *_nirs.json (203 files) (doi:10.1101/2023.01.30.23284243, page 33, paragraph 41); EthicsApprovals = All participants provided written and verbal informed consent under guidelines and regulations approved by the Yale Univ [...] in dataset_description.json (doi:10.5061/dryad.p5hqbzkt4, record > description (Methods), paragraph 5).
-- Stated by the paper, not in the BIDS metadata of this deposit (documented in MATCH.md, not written into data or participant files) (10): device.wavelengths_nm (780, 805, 830); placement.holder (optode holder cap); placement.regions (whole head (full cortical coverage)); placement.digitized (yes); placement.digitizer (Structure.IO 3D scanner); participants.age_mean (asd: 27; td: 23); participants.age_sd (asd: 5.9; td: 4.4); participants.age_range (18, 40); participants.age_unit (years); participants.population (patients: autism spectrum disorder (adults), adults (typically developed)).
+- Stated by the paper, not in the BIDS metadata of this deposit (documented in the preprint, not written into data or participant files) (10): device.wavelengths_nm (780, 805, 830); placement.holder (optode holder cap); placement.regions (whole head (full cortical coverage)); placement.digitized (yes); placement.digitizer (Structure.IO 3D scanner); participants.age_mean (asd: 27; td: 23); participants.age_sd (asd: 5.9; td: 4.4); participants.age_range (18, 40); participants.age_unit (years); participants.population (patients: autism spectrum disorder (adults), adults (typically developed)).
 - Disagrees (4): device.sampling_rate_hz: deposit 8.13008, 8.54701, paper 37; placement.n_sources: deposit 134, 128, paper 40; placement.n_detectors: deposit 134, 128, paper 40; participants.n: deposit 51, paper 50. The data were kept; see Known issues.
 - Ethics (paper): "All participants provided written and verbal informed consent under guidelines and regulations approved by the Yale University Human Investigation Committee (HIC # 1512016895)" "approved by the Yale University Human Investigation Committee (HIC # 1512016895)" (doi:10.5061/dryad.p5hqbzkt4, record > description (Methods), paragraph 5); consent: "All participants provided written and verbal informed consent under guidelines and regulations approved by the Yale University Human Investigation Committee || Assessment of the ASD participants’ capa [...]".
 ## SNIRF container notes
@@ -120,8 +118,13 @@ Acquisition facts that the recording files do not state, with where each value c
 
 ## Source files not included in this release
 
-The original upstream files that the BIDS conversion was made from (2 x .json) are not part of this release; only the converted BIDS data are. The exact upstream source is cited in SourceDatasets and in the Source section above.
+The original upstream Dryad files (Shimadzu LABNIRS NIRS text tables, eye-tracking logs, and index CSVs) are not part of this release; only the converted BIDS data are. The exact upstream source is cited in SourceDatasets and in the Source section above.
 
 ## Units & Provenance Note
-- Hemoglobin concentration changes are stored unchanged from the Shimadzu LABNIRS export without additional rescaling, using  in  (matching SNIRF  software convention).
-- No  directory is included in this repository.
+- Hemoglobin concentration changes are stored unchanged from the Shimadzu LABNIRS export without additional rescaling, in mM*cm (concentration x path length, matching the Shimadzu LABNIRS export convention).
+
+## File organization
+
+- `dataset_description.json`, `CHANGES`, `LICENSE`, `README.md`, `participants.tsv`, `participants.json`, `task-humangazecueing_events.json`, `task-robotgazecueing_events.json`: BIDS root metadata, official CC0-1.0 license text, participant table (51 subjects: 20 ASD_GC + 31 EyeFollowing), and shared event definitions.
+- `sub-*/nirs/`: Per-subject derivative SNIRF recordings (203 recordings total; 384 or 402 channels per recording at 8.13008 Hz or 8.54701 Hz) with accompanying `*_nirs.json`, `*_channels.tsv`, `*_events.tsv`, `*_optodes.tsv`, and `*_coordsystem.json`.
+- `derivatives/neuralreport/`: Automated NeuralReport quality-control summary (`README.md`, `dataset_description.json`, `report.html`, `summary.json`) generated during curation, not part of the upstream Dryad release.

@@ -1,5 +1,8 @@
-1.0.1 2026-12-19
-  - Removed dangling code/ references from README.md and clarified unscaled Shimadzu mM.cm/mM*cm hemoglobin units.
+1.0.2	2026-12-21
+  - Removed GeneratedBy CodeURL, fixed medRxiv DOI typo (10.1101/2023.01.30.23284243), removed empty Source data/code heading, MATCH.md, R6/ paths, and blank-gap unit sentences from README.md, corrected omitted-files statement, added File organization section, and added official CC0-1.0 LICENSE.
 
-1.0.0 2026-12-15
+1.0.1	2026-12-19
+  - Clarified unscaled Shimadzu mM*cm hemoglobin units in README.md.
+
+1.0.0	2026-12-15
   - Clean-history BIDS release with scrubbed recording headers, regular-Git NeuralReport QC, and verified SourceDatasets/EthicsApprovals.
