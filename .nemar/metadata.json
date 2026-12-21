@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Neural and visual processing of social gaze cueing in typical and ASD adults",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from adults with autism spectrum disorder (ASD) and typically developing adults performing social gaze cueing tasks with human and robot gaze stimuli. It provides processed haemoglobin concentration changes (oxygenated HbO, deoxygenated HbR and total HbT) from 51 participants across 203 SNIRF recordings, converted unchanged to BIDS-NIRS from the public Dryad release. The release holds no measured light intensities. The data support investigation of neural and visual processing of social gaze cueing in ASD.",
-  "methods_description": "Hemodynamic signals were acquired with a whole-head Shimadzu LABNIRS system using three wavelengths (780, 805, 830 nm), at sampling rates of about 8.55 Hz or 8.13 Hz. Participants performed human and robot gaze cueing tasks. Exported HbO, HbR and HbT signal tables were converted unchanged to SNIRF/BIDS-NIRS.",
+  "description": "A BIDS-NIRS derivative conversion of a Dryad release of whole-head fNIRS recordings from typically developing and autistic (ASD) adults performing human and robot gaze-cueing tasks. It contains 203 SNIRF recordings from 51 participants, with oxygenated and deoxygenated haemoglobin concentration changes acquired on a Shimadzu LABNIRS system. The data support study of neural and visual processing of social gaze cueing in autism.",
+  "methods_description": "Hemodynamic signals were acquired with a whole-head Shimadzu LABNIRS fNIRS system using three wavelengths (780, 805, 830 nm), sampling at about 8.5 Hz or 8.1 Hz depending on the acquisition configuration. Participants performed human gaze cueing and robot gaze cueing tasks. The released HbO, HbR and HbT tables were converted unchanged to SNIRF 1.1 in BIDS-NIRS format.",
   "license": "CC0-1.0",
   "dataset_type": "derivative",
   "authors": {
@@ -23,10 +23,12 @@
       "term": "fNIRS"
     },
     {
-      "term": "autism spectrum disorder"
+      "term": "gaze cueing"
     },
     {
-      "term": "gaze cueing"
+      "term": "Autism Spectrum Disorder",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D000067877"
     },
     {
       "term": "social cognition"
@@ -35,13 +37,7 @@
       "term": "hemoglobin"
     },
     {
-      "term": "BIDS-NIRS"
-    },
-    {
       "term": "robot gaze"
-    },
-    {
-      "term": "human-robot interaction"
     }
   ],
   "related_identifiers": [
@@ -88,5 +84,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "ba6e9faccf00d1d261c47d6dc3d7b10d12ff54c86e1453d7abbc41758d95637c"
+  "source_hash": "7eab0ec3736af48af4d68758f270816284173a86366333fa5c40ae3a2efc40d9"
 }
