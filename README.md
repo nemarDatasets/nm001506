@@ -33,7 +33,7 @@ Hirsch, Joy. "Neural and visual processing of social gaze cueing in typical and 
 
 ## At a glance
 
-- 51 participant(s); 203 SNIRF recording(s); task(s): humangazecueing, robotgazecueing; device (sidecar): Shimadzu LABNIRS; sampling 8.54701 Hz (conversion is preserving BIDS structure; details in Conversion below).
+- 51 participant(s); 203 SNIRF recording(s); task(s): humangazecueing, robotgazecueing; device (sidecar): Shimadzu LABNIRS; sampling 8.54701 Hz (128 channels, 80 recordings) or 8.13008 Hz (134 channels, 123 recordings), two acquisition configurations (details in Conversion below).
 
 ## Contents of this copy
 
