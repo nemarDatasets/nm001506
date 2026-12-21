@@ -125,5 +125,5 @@ The original upstream Dryad files (Shimadzu LABNIRS NIRS text tables, eye-tracki
 ## File organization
 
 - `dataset_description.json`, `CHANGES`, `LICENSE`, `README.md`, `participants.tsv`, `participants.json`, `task-humangazecueing_events.json`, `task-robotgazecueing_events.json`: BIDS root metadata, official CC0-1.0 license text, participant table (51 subjects: 20 ASD_GC + 31 EyeFollowing), and shared event definitions.
-- `sub-*/nirs/`: Per-subject derivative SNIRF recordings (203 recordings total; 384 or 402 channels per recording at 8.13008 Hz or 8.54701 Hz) with accompanying `*_nirs.json`, `*_channels.tsv`, `*_events.tsv`, `*_optodes.tsv`, and `*_coordsystem.json`.
+- `sub-*/nirs/`: Per-subject derivative SNIRF recordings (203 recordings total: 80 with 384 `channels.tsv` rows (128 channels, 8.54701 Hz) and 123 with 402 rows (134 channels, 8.13008 Hz); each channel has HbO, HbR and HbT rows) with accompanying `*_nirs.json`, `*_channels.tsv`, `*_events.tsv`, `*_optodes.tsv`, and `*_coordsystem.json`.
 - `derivatives/neuralreport/`: Automated NeuralReport quality-control summary (`README.md`, `dataset_description.json`, `report.html`, `summary.json`) generated during curation, not part of the upstream Dryad release.
