@@ -12,7 +12,7 @@ Associated preprint: Parker et al. (2023). Neural and visual processing of socia
 
 ## Citation and contact
 
-Hirsch, Joy. "Neural and visual processing of social gaze cueing in typical and ASD adults". https://datadryad.org/dataset/doi:10.5061/dryad.p5hqbzkt4. This deposit is a preserving BIDS structure BIDS conversion of that release.
+Hirsch, Joy. "Neural and visual processing of social gaze cueing in typical and ASD adults". https://datadryad.org/dataset/doi:10.5061/dryad.p5hqbzkt4. This deposit is a BIDS conversion of that release.
 
 ## Source
 
@@ -28,7 +28,7 @@ Hirsch, Joy. "Neural and visual processing of social gaze cueing in typical and 
 ## Licence and ethics status (2026-12-01)
 
 - Licence recorded for this deposit: CC0-1.0 (matching the open licence stated by the source record).
-- Ethics approvals recorded in dataset_description.json: All participants provided written and verbal informed consent under guidelines and regulations approved by the Yale University Human Investigation Committee (HIC # 1512016895); approved by the Yale University Human Investigation Committee (HIC # 1512016895).
+- Ethics approvals recorded in dataset_description.json: All participants provided written and verbal informed consent under guidelines and regulations approved by the Yale University Human Investigation Committee (HIC # 1512016895).
 
 
 ## At a glance
